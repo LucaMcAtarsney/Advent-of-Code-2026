@@ -36,4 +36,10 @@
     <td align="center">⭐</td>
     <td>Now get the use case for <code>defaultdict</code></td>
   </tr>
+  <tr>
+    <td><a href="day5/">Day 5</a></td>
+    <td align="center">⭐</td>
+    <td align="center">⭐</td>
+    <td>itertools is goated</td>
+  </tr>
 </table>
